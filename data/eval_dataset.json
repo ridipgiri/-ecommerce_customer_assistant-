@@ -1,0 +1,14 @@
+[
+  {
+    "query": "Where is my order ORD1001?",
+    "expected": "order_tool"
+  },
+  {
+    "query": "I want a refund",
+    "expected": "refund_tool"
+  },
+  {
+    "query": "What is your delivery policy?",
+    "expected": "rag"
+  }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "order_id": "ORD1001",
+        "customer": "John",
+        "product": "Wireless Mouse",
+        "status": "Shipped",
+        "expected_delivery": "2026-06-30"
+    },
+    {
+        "order_id": "ORD1002",
+        "customer": "Alice",
+        "product": "Mechanical Keyboard",
+        "status": "Delivered",
+        "expected_delivery": "2026-06-22"
+    },
+    {
+        "order_id": "ORD1003",
+        "customer": "David",
+        "product": "Gaming Headset",
+        "status": "Processing",
+        "expected_delivery": "2026-07-02"
+    }
+]

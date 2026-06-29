@@ -1,0 +1,12 @@
+Payment Policy
+
+We accept:
+- Credit Cards
+- Debit Cards
+- UPI
+- Net Banking
+- Wallets
+
+Cash on Delivery is available for eligible PIN codes.
+
+If a payment fails but money is deducted, the amount is automatically refunded within 3–5 business days.

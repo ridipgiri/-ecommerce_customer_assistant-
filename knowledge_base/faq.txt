@@ -1,0 +1,16 @@
+Frequently Asked Questions
+
+Q: How do I track my order?
+A: Use your Order ID in the chatbot.
+
+Q: How can I cancel my order?
+A: Orders can be cancelled before they are shipped.
+
+Q: How long does delivery take?
+A: Standard delivery takes 3–5 business days.
+
+Q: How do refunds work?
+A: Refunds are processed within 5 business days.
+
+Q: Can I change my delivery address?
+A: Yes, before the order is shipped.
