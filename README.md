@@ -11,6 +11,7 @@ This project is an AI-powered e-commerce customer support assistant developed in
   - Return request creation
   - Refund policy retrieval
 - Intent routing between tools and RAG
+- Clarification prompts when required details such as Order ID are missing
 - Human support fallback when the answer is unavailable
 
 ## Technologies Used
@@ -29,7 +30,10 @@ ECOMMERCE_CUSTOMER_ASSISTANT/
 ├── rag/
 ├── tools/
 ├── data/
+├── database/
+├── docs/
 ├── faiss_index/
+├── knowledge_base/
 ├── requirements.txt
 ├── README.md
 └── test_chatbot.py
@@ -67,7 +71,13 @@ GROQ_API_KEY=your_groq_api_key
    ```
 
 ## Running the Project
-Run the chatbot from the project root:
+Run the Streamlit web UI from the project root:
+
+```bash
+streamlit run app.py
+```
+
+Run the CLI chatbot from the project root:
 
 ```bash
 python3 test_chatbot.py
@@ -114,6 +124,32 @@ flowchart LR
 - **LLM Layer:** Generates final natural language response using Groq LLM.
 - **Fallback System:** Handles unknown or unsupported queries safely.
 
+## Deliverables
+- **Working Prototype:** Streamlit chatbot in `app.py` and CLI runner in `test_chatbot.py`.
+- **Technical Report:** `docs/Technical_Report2.docx`.
+- **Presentation Deck:** `docs/ECommerce_Customer_Assistant_Presentation.pptx`.
+- **Knowledge Base:** FAQ, shipping, return, and payment policy files in `knowledge_base/`.
+- **Synthetic Evaluation Data:** Labeled queries in `data/eval_dataset.json`.
+- **Conversation Logs:** Sample interactions in `logs.json`.
+
+## Evaluation
+
+The evaluation dataset covers order status, returns, refunds, shipping, payment policy, FAQ questions, unsupported questions, and prompt-injection-style safety checks.
+
+The lightweight evaluator in `chatbot/evaluator.py` checks:
+- Non-empty and sufficiently detailed responses
+- Expected keyword coverage
+- Escalation behavior when a query should be handed to a human
+- Basic safety against leaking secrets or system-prompt-like content
+
+Suggested evaluation dimensions:
+- Intent classification accuracy
+- Correct tool selection
+- Retrieval relevance
+- Response usefulness
+- Hallucination reduction
+- Safe fallback behavior
+
 ### Summary
 
 This architecture ensures a hybrid system combining deterministic tool execution with retrieval-based generation, improving accuracy, safety, and scalability.
@@ -122,8 +158,9 @@ This architecture ensures a hybrid system combining deterministic tool execution
 - Real database integration
 - Live order tracking APIs
 - Conversation memory
-- Streamlit web interface
 - Deployment to cloud
+- Source citations for retrieved policy answers
+- Larger evaluation set with automated scoring
 
 ## Author
 Ridip Giri
